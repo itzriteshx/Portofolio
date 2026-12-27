@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * ALEX MORGAN - FUTURISTIC PORTFOLIO SCRIPT
+ * RITESH DEY - FUTURISTIC PORTFOLIO SCRIPT
  * Vanilla JavaScript (ES6+)
  * No external frameworks or npm packages required.
  * Run directly by opening index.html in any modern web browser.
